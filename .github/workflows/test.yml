@@ -26,6 +26,6 @@ jobs:
         - name: Install Dependencies
           run: npm ci
         - name: Build the code
-          run: npm build
+          run: npm run build
         - name: Deploy the code
           run: echo "Deploying..."
